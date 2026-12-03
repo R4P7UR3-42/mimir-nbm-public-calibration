@@ -1,0 +1,22 @@
+{
+  "schema": "noaa_nbm_q95_f066_public_durable_provenance_v1",
+  "source_repository": "R4P7UR3-42/mimir-nbm-public-calibration",
+  "workflow_path": ".github/workflows/f066-daily-source.yml",
+  "workflow_source_sha": "a09521d55062156190081788a70a22fe1a6aed4c",
+  "workflow_run_id": "47198799738",
+  "workflow_run_attempt": 1,
+  "market_date": "2026-12-05",
+  "evidence_sha256": "bfea8aa051b561d2b97c092d26cc9529f9faa3e1e24a13a0306a103e4c220e64",
+  "create_once_commit_path": "evidence-f066/2026-12-05",
+  "research_only": true,
+  "source_only": true,
+  "credential_required": false,
+  "provider_confirmed_fill_evidence": false,
+  "recommendation_authority": false,
+  "order_authority": false,
+  "capital_risk_authority": false,
+  "trading_authority": false,
+  "production_activation": false,
+  "active_trading_capability_changed": false,
+  "automatic_production_activation": false
+}
