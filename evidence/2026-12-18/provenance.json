@@ -1,0 +1,22 @@
+{
+  "schema": "noaa_nbm_q95_public_durable_provenance_v1",
+  "source_repository": "R4P7UR3-42/mimir-nbm-public-calibration",
+  "workflow_path": ".github/workflows/one-date-canary.yml",
+  "workflow_source_sha": "49e9e9adbc5a66bb3f6d82d9f4fcd59e0f731e85",
+  "workflow_run_id": "50185180535",
+  "workflow_run_attempt": 1,
+  "market_date": "2026-12-18",
+  "evidence_sha256": "7431fe934f785b598d897132cec947636f475f26710876aa7ea74e50dd1ea4f7",
+  "create_once_commit_path": "evidence/2026-12-18",
+  "research_only": true,
+  "source_only": true,
+  "credential_required": false,
+  "provider_confirmed_fill_evidence": false,
+  "recommendation_authority": false,
+  "order_authority": false,
+  "capital_risk_authority": false,
+  "trading_authority": false,
+  "production_activation": false,
+  "active_trading_capability_changed": false,
+  "automatic_production_activation": false
+}
